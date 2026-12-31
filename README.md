@@ -9,3 +9,16 @@ Java Swing desktop application for creating, editing, deleting, and managing wor
 - `src/service/` - `WorkoutService` business logic and validation
 - `src/ui/` - `WorkoutManagementFrame` Swing desktop interface
 - `sql/schema.sql` - Database schema for `users`, `workouts`, `exercises`, and `user_logs`
+
+## Compile & Run
+### Windows (PowerShell)
+```powershell
+javac -d out src\Main.java src\model\*.java src\repository\*.java src\service\*.java src\ui\*.java
+java -cp out Main
+```
+
+### Linux / macOS
+```bash
+javac -d out $(find src -name "*.java")
+java -cp out Main
+```
