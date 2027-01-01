@@ -1,23 +1,22 @@
-Workout Routine Planner and Tracker
+# Workout Routine Planner and Tracker
 
-Member 2 – System Design and UML Diagrams
+##Member 2 – System Design and UML Diagrams
 
 This part of the project focuses on designing the Workout Routine Planner system. I worked on the system design and prepared five UML diagrams to show how the system is organized and how its different parts work together.
 
-Diagrams Included
-1. System Architecture Diagram
-2. Use Case Diagram
-3. Class Diagram
-4. Activity Diagram
-5. Sequence Diagram
+##Diagrams Included
+**1. System Architecture Diagram**
+**2. Use Case Diagram**
+**3. Class Diagram**
+**4. Activity Diagram**
+**5. Sequence Diagram**
 
-Project Files
+##Project Files
 
-- "UML Diagram.pdf" – Contains all five diagrams.
-- "Workout_Routine_Planner.mdj" – StarUML project file.
-- "Code Skeleton.zip" – Generated class code.
+- Five UML diagrams exported in PNG format
+- Workout_Routine_Planner.mdj-The StarUML project file containing the diagrams.
 
-These diagrams help explain the structure, functions, and interactions of the Workout Routine Planner system.
+These diagrams help explain the structure, functions, and interactions of the Workout Routine Planner and Tracker system.
 
 
 
