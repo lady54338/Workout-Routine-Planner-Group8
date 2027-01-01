@@ -2,6 +2,8 @@
 
 ##Member 2 – System Design and UML Diagrams
 
+**Contributor: Beamlak Nigusse**
+
 This part of the project focuses on designing the Workout Routine Planner system. I worked on the system design and prepared five UML diagrams to show how the system is organized and how its different parts work together.
 
 ##Diagrams Included
