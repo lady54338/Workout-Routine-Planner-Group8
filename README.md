@@ -15,8 +15,9 @@ This part of the project focuses on designing the Workout Routine Planner system
 
 ##Project Files
 
-- Five UML diagrams exported in PNG format
-- - Workout_Routine_Planner.mdj-The StarUML project file containing the diagrams.
+- Five UML diagrams exported in PNG format.
+- Workout_Routine_Planner.mdj-The StarUML project file containing the diagrams.
+- The four generated class code.
 
 These diagrams help explain the structure, functions, and interactions of the Workout Routine Planner and Tracker system.
 
